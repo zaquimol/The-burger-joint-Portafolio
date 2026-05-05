@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/src/assets/Logo minimalista.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <title>THE BURGER JOINT | Sabor Forjado a Fuego</title>
+    <meta name="description" content="En la fundición de THE BURGER JOINT, cada hamburguesa se construye con la precisión de un artesano metalúrgico. Descubre nuestras smashed burgers premium en Madrid." />
+    <meta name="keywords" content="hamburguesas, smashed burgers, gourmet, madrid, the burger joint, comida industrial" />
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Work+Sans:wght@300..600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "THE BURGER JOINT",
+        "image": "https://theburgerjoint.com/assets/logo.png",
+        "url": "https://theburgerjoint.com",
+        "telephone": "+34912345678",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Calle del Hierro 142",
+          "addressLocality": "Madrid",
+          "postalCode": "28001",
+          "addressCountry": "ES"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"],
+            "opens": "13:00",
+            "closes": "23:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Friday", "Saturday", "Sunday"],
+            "opens": "13:00",
+            "closes": "01:00"
+          }
+        ],
+        "servesCuisine": "Hamburguesas, Smashed Burgers",
+        "priceRange": "$$"
+      }
+    </script>
+  </head>
+  <body class="bg-surface text-on-background">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

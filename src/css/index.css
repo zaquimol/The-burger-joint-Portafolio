@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --surface: #141313;
+    --on-background: #e5e2e1;
+    --primary: #c8c6c5;
+    --secondary-container: #fabd00;
+  }
+
+  body {
+    @apply bg-background text-on-background font-body;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+}
+
+@layer components {
+  .brushed-metal {
+    background-image: linear-gradient(45deg, rgba(255, 255, 255, 0.05) 25%, transparent 25%, transparent 50%, rgba(255, 255, 255, 0.05) 50%, rgba(255, 255, 255, 0.05) 75%, transparent 75%, transparent);
+    background-size: 4px 4px;
+  }
+
+  .text-glow {
+    text-shadow: 0 0 15px rgba(250, 189, 0, 0.4);
+  }
+
+  .wood-texture {
+    background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAE1PR0j5opeDU2Y9QSyTFfw4uZXz5SR4H0ImEdgel8iPGlUvzvc-yFcGH2Xg25u8Ef8c-7riQHm6BxRxYDdoSrq0Yv_lz8dpj3E9HPxu5Nyt_zDpsTFXX353gdEDnyhQqBuu5Pi94N0XA-m7DXFGA8bi517TVVICTbFkywXFT2ih6amTJpjvrjyWe0XFFUFgJT7GqmFZLp9H2pqn8k3Vyh8UklvNau2yeUXJ8y3tQwfYouVZDcjeUxQQWhL7QxA5pIUc-PV9oE6x4');
+    background-blend-mode: overlay;
+  }
+
+  .inner-glow {
+    box-shadow: inset 0 0 15px rgba(255, 255, 255, 0.05);
+  }
+}
