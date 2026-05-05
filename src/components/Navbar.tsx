@@ -34,7 +34,7 @@ const Navbar: React.FC = () => {
               </Link>
               <Link 
                 to="/menu" 
-                className={`${isMenuPage ? 'text-amber-500 border-b-2 border-amber-500 pb-1' : 'text-neutral-400 hover:text-amber-400'} transition-colors duration-300`}
+                className={`${isMenuPage ? 'text-amber-500' : 'text-neutral-400 hover:text-amber-400'} transition-colors duration-300`}
               >
                 Menú
               </Link>
